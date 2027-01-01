@@ -193,8 +193,7 @@ elif page == PAGES[2]:
         m1.metric('Tahmini forklift yolu', f'{pred:,.0f} birim')
         m2.metric('Yaklaşık aralık', f"{max(0, pred - M['band80']):,.0f} – {pred + M['band80']:,.0f}")
         m3.metric('Geçmişte toplanmış ürün', f"%{100 * f['known_share']:.0f}")
-        st.caption(f"Aralık = tahmin ± {M['band80']:,.0f} birim. Bu pay, doğrulama dalgalarının %80'inde hatanın altında kaldığı değerdir. "
-                   f"Sonradan test dalgalarında denendiğinde gerçek yolların %{100 * M['coverage']:.0f}'i bu aralıkta çıktı; kesin bir garanti değildir. 'Birim' metre değildir.")
+        
         if len(rows) <= 4:
             st.warning('Çok küçük dalgalarda tahmin hatası yüksektir; sonuca temkinli yaklaşın.')
 
