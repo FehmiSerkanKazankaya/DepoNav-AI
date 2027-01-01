@@ -20,3 +20,7 @@ Python 3.12+ gerekir.
 Uygulamanın ilk sekmesi test dalgalarında ML tahminini (adres yok) Exact TSP ile (adres var) karşılaştırır ve forklifti canlandırır.
 
 Veri: Furlan de Assis, R. (2024), Mendeley Data, https://doi.org/10.17632/pf2w725pw3.1, CC BY 4.0.
+
+## Uygulama linki
+
+https://deponav-ai-project.streamlit.app/
