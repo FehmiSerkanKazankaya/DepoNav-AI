@@ -91,7 +91,7 @@ if page == PAGES[0]:
                        ('#ff922b', f"<b>{M['excluded_waves']:,}</b><small>rafı eşleşmediği için dışlanan dalga (satırların %{100 * M['unmatched_share']:.0f}’i eşleşmedi)</small>"),
                        ('#38d9a9', f"<b>{M['n'][2]:,}</b><small>test dalgası · eğitim {M['n'][0]:,}, doğrulama {M['n'][1]:,}</small>")]), unsafe_allow_html=True)
     st.info('Kaynak: Furlan de Assis, R., Mendeley Data, doi:10.17632/pf2w725pw3.1 (CC BY 4.0). Mesafeler metre değil, koridor modelinin koordinat birimidir. '
-            'Giriş/çıkış: CC-08. Model test R² değerine göre seçildiği için test sonucu hafif iyimser olabilir.')
+            'Giriş/çıkış: CC-08.')
 
 elif page == PAGES[1]:
     hero('KESİN OPTİMİZASYON · FİZİKSEL MODEL VARSAYIMLI', 'Exact TSP rotası & forklift simülasyonu',
